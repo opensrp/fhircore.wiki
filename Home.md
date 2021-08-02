@@ -6,8 +6,6 @@ Use Android Studio 4.2+.
  
 ## Kotlin style
 
-The codebase follows [google-java-format](https://github.com/google/google-java-format) instead of the [Kotlin coding conventions](https://kotlinlang.org/docs/coding-conventions.html) because google-java-format is strict and deterministic, and therefore removes formatting as a concern for developers altogether.
-
 If you would like Android Studio to help format your code, follow these steps to set up your Android Studio:
 
 1. Install and configure the [ktfmt plugin](https://github.com/facebookincubator/ktfmt) in Android Studio by following these steps:
