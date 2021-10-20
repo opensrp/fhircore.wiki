@@ -20,6 +20,12 @@ Note that you don't have to do any of these. You could rely on spotless to forma
 
 # Development
 
+## Naming Conventions
+
+- When using abbreviations in CamelCase, keep the first letter capitalized and lowercase the remaining letters. For example
+    - A "BMI Thresholds" variable name must be written as `bmiThresholds`
+    - An "ANC Patient Repository" class name must be written as `AncPatientRespository`
+
 ## Branch Naming
 
 Create a new branch using the following naming convention:
