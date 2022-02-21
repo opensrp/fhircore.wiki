@@ -5,9 +5,9 @@ Last Updated Feb 21st 2022
 ### **Project Title :** FHIRPath & CQL Evaluation enhancements 
 
 **Description**
-FHIRPath is a path based navigation and extraction language, somewhat like XPath. Operations are expressed in terms of the logical content of hierarchical data models, and support traversal, selection and filtering of data. Its design was influenced by the needs for path navigation, selection and formulation of invariants in both HL7 Fast Healthcare Interoperability Resources (FHIR) and HL7 Clinical Quality Language (CQL).
+FHIRPath is a path based navigation and extraction language, somewhat like XPath. Operations are expressed in terms of the logical content of hierarchical data models, and support traversal, selection and filtering of data. Its design was influenced by the need for path navigation, selection and formulation of invariants in both HL7 Fast Healthcare Interoperability Resources (FHIR) and HL7 Clinical Quality Language (CQL).
 
-The Clinical Quality Language Specification [1] defines a representation for the expression of clinical knowledge that can be used within both the Clinical Decision Support (CDS) and Clinical Quality Measurement (CQM) domains. Although several standards exist for the expression of clinical quality logic, these standards are not widely adopted and present various barriers to point-to-point sharing of clinical knowledge artifacts such as lack of tooling, complexity of implementation, or insufficient expressivity.[2]
+The Clinical Quality Language Specification [1] defines a representation for the expression of clinical knowledge that can be used within both the Clinical Decision Support (CDS) and Clinical Quality Measurement (CQM) domains. Although several standards exist for the expression of clinical quality logic, these standards are not widely adopted and present various barriers to point-to-point sharing of clinical knowledge artefacts such as lack of tooling, the complexity of implementation, or insufficient expressivity.[2]
 
 **Expected outcomes**
 1. Implement Java library for path selections, expressions and functions
@@ -32,7 +32,7 @@ The Clinical Quality Language Specification [1] defines a representation for the
 ### **Project Title :** Expression-based population 
 
 **Description**
-Proposing to work on an Expression-based population. The data capture library is a partial implementation of the FHIR SDC specification. This project will add the ability to populate a FHIR Questionnaire for viewing or editing following the SDC specification (Expression-based population). This approach to population is more generic. It supports retrieving data from any queryable FHIR resources available on the source system. Those queries can be based on the context in which the QuestionnaireResponse is being generated and/or on the results of other queries. Furthermore, it permits FHIRPath and CQL operations to be done on the resulting data such as calculations, conditional determinations, etc.
+Proposing to work on an Expression-based population. The data capture library is a partial implementation of the FHIR SDC specification. This project will add the ability to populate an FHIR Questionnaire for viewing or editing following the SDC specification (Expression-based population). This approach to the population is more generic. It supports retrieving data from any queryable FHIR resources available on the source system. Those queries can be based on the context in which the QuestionnaireResponse is being generated and/or on the results of other queries. Furthermore, it permits FHIRPath and CQL operations to be done on the resulting data such as calculations, conditional determinations, etc.
 
 
 **Expected outcomes**
@@ -63,7 +63,7 @@ Add a location widget that allows you to submit the location with GPS coordinate
 Describe the solution you'd like
 
 **ANC Usecase**
-In the ANC use case, add a location of a facility or a family residence or village during a family registration/enrollment Encounter that will in turn reference a Patient plus a Practitioner. Tagged via Encounter.location This should submit a location payload tagged to a patient while enrolling ANC Clients or registering a family and its householder members
+In the ANC use case, add a location of a facility or a family residence or village during a family registration/enrollment Encounter that will in turn reference a Patient plus a Practitioner. Tagged via Encounter. location This should submit a location payload tagged to a patient while enrolling ANC Clients or registering a family and its householder members
     
 
 **Expected outcomes**
@@ -71,7 +71,7 @@ In the ANC use case, add a location of a facility or a family residence or villa
 2. Get the GPS Coordinates of a given point/location 
 3. Save the GPS coordinates 
 4. Add the Coordinates to a Questionnaire response 
-5. Extract the location details and link it to a structure (Building where a household resides in)
+5. Extract the location details and link them to a structure (Building where a household resides)
     
 
 **Skills required / preferred**
@@ -103,7 +103,7 @@ An International Patient Summary (IPS) document is an electronic health record e
 1. Implementation of composite search.
 1. Implementation of FHIR Profiles
 1. Splitting of the long questionnaires forms into segments so that it becomes easy for the users to fill them.
-1. Storing information of incomplete questionnaires.
+1. Storing information on incomplete questionnaires.
 1. Enhancement of the UI of all the three Apps and make them as user friendly as possible.
 1. Implement user-friendly special features like:
 1. Gestures control for movement between pages
