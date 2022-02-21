@@ -1,4 +1,4 @@
-# GSoC Project Ideas
+# GSoC Project Ideas - (TO BE COMPLETED by Feb 22 2022 9pm EST)
 
 ## **Project 1**
 ### **Project Title :** CQL Evaluation enhancements 
