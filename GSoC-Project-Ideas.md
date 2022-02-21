@@ -1,4 +1,3 @@
-# GSoC Project Ideas  
 Last Updated Feb 21st 2022
 
 ## **Project 1**
