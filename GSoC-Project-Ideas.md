@@ -1,4 +1,4 @@
-# GSoC Project Ideas - (TO BE COMPLETED by Feb 22 2022 9pm EST)
+# GSoC Project Ideas - (TO BE COMPLETED by Feb 21 2022 9pm EST)
 
 ## **Project 1**
 ### **Project Title :** CQL Evaluation enhancements 
@@ -58,7 +58,7 @@
 
 ## **Project 3**
 ### **Project Title :** Location Mapping Widget Support in SDC 
-
+https://github.com/google/android-fhir/issues/800
 **Description**
 1. Test 
 2. Test
