@@ -1,4 +1,5 @@
-# GSoC Project Ideas - (TO BE COMPLETED by Feb 21 2022 9pm EST)
+# GSoC Project Ideas  
+Last Updated Feb 21st 2022
 
 ## **Project 1**
 ### **Project Title :** FHIRPath & CQL Evaluation enhancements 
@@ -66,9 +67,11 @@ In the ANC use case, add a location of a facility or a family residence or villa
     
 
 **Expected outcomes**
-1. Test 
-2. Test
-3. Test
+1. Add location mapping widget to a questionnaire  
+2. Get the GPS Coordinates of a given point/location 
+3. Save the GPS coordinates 
+4. Add the Coordinates to a Questionnaire response 
+5. Extract the location details and link it to a structure (Building where a household resides in)
     
 
 **Skills required / preferred**
