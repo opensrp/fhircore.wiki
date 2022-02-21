@@ -1,5 +1,7 @@
-**Project 1**
-**Project Title :** CQL Library for Android
+# GSoC Project Ideas
+
+## **Project 1**
+### **Project Title :** CQL Library for Android
 
 **Description**
 1. Test 
@@ -26,8 +28,8 @@
 
 
 
-**Project 2**
-**Project Title :** CQL Library for Android
+## **Project 2**
+### **Project Title :** CQL Library for Android
 
 **Description**
 1. Test 
@@ -54,8 +56,8 @@
 
 
 
-**Project 3**
-**Project Title :** CQL Library for Android
+## **Project 3**
+### **Project Title :** CQL Library for Android
 
 **Description**
 1. Test 
@@ -81,8 +83,8 @@
 **Grading** : Medium
 
 
-**Project 4**
-**Project Title :** CQL Library for Android
+## **Project 4**
+### **Project Title :** CQL Library for Android
 
 **Description**
 1. Test 
@@ -108,8 +110,8 @@
 **Grading** : Medium
 
 
-**Project 5**
-**Project Title :** CQL Library for Android
+## **Project 5**
+### **Project Title :** CQL Library for Android
 
 **Description**
 1. Test 
