@@ -9,9 +9,9 @@ FHIRPath is a path based navigation and extraction language, somewhat like XPath
 The Clinical Quality Language Specification [1] defines a representation for the expression of clinical knowledge that can be used within both the Clinical Decision Support (CDS) and Clinical Quality Measurement (CQM) domains. Although several standards exist for the expression of clinical quality logic, these standards are not widely adopted and present various barriers to point-to-point sharing of clinical knowledge artifacts such as lack of tooling, complexity of implementation, or insufficient expressivity.[2]
 
 **Expected outcomes**
-Goal 1: Implement Java library for path selections, expressions and functions
-Goal 2: Implement Java library for operations, aggregates and lexical elements, using Javascript library as an example
-Goal 3: All features of FHIRSpec requirements met. Note: As aggregates, types - reflection and functions - Math are only marked for standard trial use there may be some problems with implementing them
+1. Implement Java library for path selections, expressions and functions
+1. Implement Java library for operations, aggregates and lexical elements, using Javascript library as an example
+1. ll features of FHIRSpec requirements met. Note: As aggregates, types - reflection and functions - Math are only marked for standard trial use there may be some problems with implementing them
     
 
 **Skills required / preferred**
