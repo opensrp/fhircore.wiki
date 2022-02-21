@@ -1,7 +1,7 @@
 # GSoC Project Ideas
 
 ## **Project 1**
-### **Project Title :** CQL Library for Android
+### **Project Title :** CQL Evaluation enhancements 
 
 **Description**
 1. Test 
@@ -29,7 +29,7 @@
 
 
 ## **Project 2**
-### **Project Title :** CQL Library for Android
+### **Project Title :** Dynamic select options in the Structured Data capture Library 
 
 **Description**
 1. Test 
@@ -57,7 +57,7 @@
 
 
 ## **Project 3**
-### **Project Title :** CQL Library for Android
+### **Project Title :** Location Mapping Widget Support in SDC 
 
 **Description**
 1. Test 
@@ -84,7 +84,7 @@
 
 
 ## **Project 4**
-### **Project Title :** CQL Library for Android
+### **Project Title :** Customizable Themes in SDC 
 
 **Description**
 1. Test 
