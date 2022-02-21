@@ -28,13 +28,11 @@ The Clinical Quality Language Specification [1] defines a representation for the
 
 
 ## **Project 2**
-### **Project Title :** Dynamic select options in the Structured Data capture Library 
+### **Project Title :** Expression based extraction 
 
 **Description**
-1. Test 
-2. Test
-3. Test
-    
+Proposing to work on an Expression-based population. The data capture library is a partial implementation of the FHIR SDC specification. This project will add the ability to populate a FHIR Questionnaire for viewing or editing following the SDC specification (Expression-based population). 
+
 
 **Expected outcomes**
 1. Test 
@@ -48,7 +46,7 @@ The Clinical Quality Language Specification [1] defines a representation for the
     
 **Preferred**:
 1. Kotlin
-2. Knowledge of CQL and FHIR
+2. Knowledge of Structured Data Capture Library and Extraction methods 
 3. Interest in Healthcare interoperability
 
 **Grading** : Medium
@@ -78,40 +76,16 @@ In the ANC use case, add a location of a facility or a family residence or villa
     
 **Preferred**:
 1. Kotlin
-2. Knowledge of CQL and FHIR
+2. Usage of GeoJson
 3. Interest in Healthcare interoperability
 
 **Grading** : Medium
+
+
+
 
 
 ## **Project 4**
-### **Project Title :** Customizable Themes in SDC 
-
-**Description**
-1. Test 
-2. Test
-3. Test
-    
-
-**Expected outcomes**
-1. Test 
-2. Test
-3. Test
-    
-
-**Skills required / preferred**
-**Required**:
-1. Android programming
-    
-**Preferred**:
-1. Kotlin
-2. Knowledge of CQL and FHIR
-3. Interest in Healthcare interoperability
-
-**Grading** : Medium
-
-
-## **Project 5**
 ### **Project Title :** Implementation and UI Development of Android FHIR (FHIR Profile  - IPS)
 
 **Description**
@@ -143,7 +117,8 @@ An International Patient Summary (IPS) document is an electronic health record e
     
 **Preferred**:
 1. Kotlin
-2. Knowledge of CQL and FHIR
+2. Material Design
+3. Jetpack Compose
 3. Interest in Healthcare interoperability
 
 **Grading** : Medium
