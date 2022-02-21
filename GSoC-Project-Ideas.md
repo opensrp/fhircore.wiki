@@ -1,18 +1,17 @@
 # GSoC Project Ideas - (TO BE COMPLETED by Feb 21 2022 9pm EST)
 
 ## **Project 1**
-### **Project Title :** CQL Evaluation enhancements 
+### **Project Title :** FHIRPath & CQL Evaluation enhancements 
 
 **Description**
-1. Test 
-2. Test
-3. Test
-    
+FHIRPath is a path based navigation and extraction language, somewhat like XPath. Operations are expressed in terms of the logical content of hierarchical data models, and support traversal, selection and filtering of data. Its design was influenced by the needs for path navigation, selection and formulation of invariants in both HL7 Fast Healthcare Interoperability Resources (FHIR) and HL7 Clinical Quality Language (CQL).
+
+The Clinical Quality Language Specification [1] defines a representation for the expression of clinical knowledge that can be used within both the Clinical Decision Support (CDS) and Clinical Quality Measurement (CQM) domains. Although several standards exist for the expression of clinical quality logic, these standards are not widely adopted and present various barriers to point-to-point sharing of clinical knowledge artifacts such as lack of tooling, complexity of implementation, or insufficient expressivity.[2]
 
 **Expected outcomes**
-1. Test 
-2. Test
-3. Test
+Goal 1: Implement Java library for path selections, expressions and functions
+Goal 2: Implement Java library for operations, aggregates and lexical elements, using Javascript library as an example
+Goal 3: All features of FHIRSpec requirements met. Note: As aggregates, types - reflection and functions - Math are only marked for standard trial use there may be some problems with implementing them
     
 
 **Skills required / preferred**
@@ -58,12 +57,13 @@
 
 ## **Project 3**
 ### **Project Title :** Location Mapping Widget Support in SDC 
-https://github.com/google/android-fhir/issues/800
 
 **Description**
-1. Test 
-2. Test
-3. Test
+Add a location widget that allows you to submit the location with GPS coordinates and location details as FHIR Location resources
+Describe the solution you'd like
+
+**ANC Usecase**
+In the ANC use case, add a location of a facility or a family residence or village during a family registration/enrollment Encounter that will in turn reference a Patient plus a Practitioner. Tagged via Encounter.location This should submit a location payload tagged to a patient while enrolling ANC Clients or registering a family and its householder members
     
 
 **Expected outcomes**
@@ -112,18 +112,29 @@ https://github.com/google/android-fhir/issues/800
 
 
 ## **Project 5**
-### **Project Title :** CQL Library for Android
+### **Project Title :** Implementation and UI Development of Android FHIR (FHIR Profile  - IPS)
 
 **Description**
-1. Test 
-2. Test
-3. Test
+An International Patient Summary (IPS) document is an electronic health record extract containing essential healthcare information about a subject of care. As specified in EN 17269 and ISO/DIS 27269, it is designed for supporting the use case scenario for ‘unplanned, cross border care’, but it is not limited to it. It is intended to be international, i.e., to provide generic solutions for global application beyond a particular region or country.
     
 
 **Expected outcomes**
-1. Test 
-2. Test
-3. Test
+1. Implement synchronization in a separate module. Sync will take place periodically.
+1. Research on Full text search and implement it.
+1. Research on switching from Retrofit to Hapi Android Client, and implement it if it's possible to do so.
+1. Implementation of composite search.
+1. Implementation of FHIR Profiles
+1. Splitting of the long questionnaires forms into segments so that it becomes easy for the users to fill them.
+1. Storing information of incomplete questionnaires.
+1. Enhancement of the UI of all the three Apps and make them as user friendly as possible.
+1. Implement user-friendly special features like:
+1. Gestures control for movement between pages
+1. Implement Voice mode interaction with the app, in local languages, in areas like search, form filling etc.
+1. Add Tutorial Pages during the start of the apps (to be shown, when users open the app for the first time), to inform the user how to use the app.
+1. Write scripts to auto-generate APKIn-app files, when some PR’s get merged and store them in a different branch, for an easy check.
+1. Fix existing bugs, and solve existing issues.
+1. Cover the entire codebase with Unit Tests/Instrumentation Test/ Integration Test.
+
     
 
 **Skills required / preferred**
