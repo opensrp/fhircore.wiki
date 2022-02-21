@@ -28,16 +28,17 @@ The Clinical Quality Language Specification [1] defines a representation for the
 
 
 ## **Project 2**
-### **Project Title :** Expression based extraction 
+### **Project Title :** Expression-based population 
 
 **Description**
-Proposing to work on an Expression-based population. The data capture library is a partial implementation of the FHIR SDC specification. This project will add the ability to populate a FHIR Questionnaire for viewing or editing following the SDC specification (Expression-based population). 
+Proposing to work on an Expression-based population. The data capture library is a partial implementation of the FHIR SDC specification. This project will add the ability to populate a FHIR Questionnaire for viewing or editing following the SDC specification (Expression-based population). This approach to population is more generic. It supports retrieving data from any queryable FHIR resources available on the source system. Those queries can be based on the context in which the QuestionnaireResponse is being generated and/or on the results of other queries. Furthermore, it permits FHIRPath and CQL operations to be done on the resulting data such as calculations, conditional determinations, etc.
 
 
 **Expected outcomes**
-1. Test 
-2. Test
-3. Test
+1. Create a sample questionnaire 
+2. Add Expression based extraction 
+3. Extract & Store extracted resources 
+4. Load save resources 
     
 
 **Skills required / preferred**
@@ -46,7 +47,7 @@ Proposing to work on an Expression-based population. The data capture library is
     
 **Preferred**:
 1. Kotlin
-2. Knowledge of Structured Data Capture Library and Extraction methods 
+2. Knowledge of Structured Data Capture Library,  Extraction methods & Population methods 
 3. Interest in Healthcare interoperability
 
 **Grading** : Medium
