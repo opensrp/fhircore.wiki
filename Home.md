@@ -84,7 +84,7 @@ Thus the following are all valid tags that will trigger the generation of a rele
 |------ |------ |
 | <pre> TITLE <br/> - Release note 1<br/> - Release note 2</pre> | <pre> BETA RELEASE <br/> - Adds Login by PIN functionality <br/> - Fixes sync bug on initial install </pre> |
 
-**Note:** For convention, the TITLE should be capitalized.
+**Note:** For convention, the TITLE should be _capitalized_.
 
 # Code Reviews
 
