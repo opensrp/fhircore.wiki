@@ -79,11 +79,11 @@ Thus the following are all valid tags that will trigger the generation of a rele
 > - v1.2.0-quest-rc1
 
 **Note:** e.g. when creating a tag for the _quest version 1.2.0_, use the command `git tag -a v1.2.0-quest -s  && git push origin v1.2.0-quest`. <br/> When you run the command, you will be prompted to _add a message_. The message should be of the format: 
-```yaml
-TITLE
-- Release note 1
-- Release note 2
-```
+
+|    Template   |   Sample    |
+|------ |------ |
+| <pre> TITLE <br/> - Release note 1<br/> - Release note 2</pre> | <pre> BETA RELEASE <br/> - Adds Login by PIN functionality <br/> - Fixes sync bug on initial install </pre> |
+
 **Note:** For convention, the TITLE should be capitalized.
 
 # Code Reviews
