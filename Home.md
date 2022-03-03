@@ -70,7 +70,7 @@ and run the following command to apply fixes to the violations:
 ```
 # Releases
 
-As part of integrating Continuous Delivery(CD) into the development lifecycle, CI has been set up to trigger release APK generation. The configuration requires the tag to have a prefix in the format `v[0-9].[0-9].[0-9]`
+As part of integrating Continuous Delivery(CD) into the development lifecycle, CI has been set up to trigger release APK generation. The configuration requires the tag to have a prefix in the format `v[0-9]+.[0-9]+.[0-9]+[0-9a-zA-Z.-]+`
 
 Thus the following are all valid tags that will trigger the generation of a release APK 
 > - v1.2.0
@@ -82,9 +82,15 @@ Thus the following are all valid tags that will trigger the generation of a rele
 
 |    Template   |   Sample    |
 |------ |------ |
-| <pre> TITLE <br/> - Release note 1<br/> - Release note 2</pre> | <pre> BETA RELEASE <br/> - Adds Login by PIN functionality <br/> - Fixes sync bug on initial install </pre> |
+| <pre> TITLE <br/> - Release note 1<br/> - Release note 2</pre> | <pre> BETA RELEASE <br/> - Adds Login by PIN functionality <br/> - Fixes sync bug causing crash on install </pre> |
 
 **Note:** For convention, the TITLE should be _capitalized_.
+
+## Deleting a tag
+Sometimes you may want to delete a tag e.g. if you push an incorrect tag, need to update the tag message e.t.c <br/>
+To achieve this in the case of deleting the v1.2.0-quest tag run the command `git push --delete origin v1.2.0-quest && git tag --delete v1.2.0-quest`
+
+NB: Check out the [README.md](https://github.com/opensrp/fhircore/tree/main/android#keystore-credentials) documentation on how to set up your Keystore
 
 # Code Reviews
 
