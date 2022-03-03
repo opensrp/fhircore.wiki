@@ -68,6 +68,23 @@ and run the following command to apply fixes to the violations:
 ```
 ./gradlew spotlessApply
 ```
+# Releases
+
+As part of integrating Continuous Delivery(CD) into the development lifecycle, CI has been set up to trigger release APK generation. The configuration requires the tag to have a prefix in the format `v[0-9].[0-9].[0-9]`
+
+Thus the following are all valid tags that will trigger the generation of a release APK 
+> - v1.2.0
+> - v1.2.0-alpha
+> - v1.2.0-g6pd-beta
+> - v1.2.0-quest-rc1
+
+**Note:** e.g. when creating a tag for the _quest version 1.2.0_, use the command `git tag -a v1.2.0-quest -s  && git push origin v1.2.0-quest`. <br/> When you run the command, you will be prompted to _add a message_. The message should be of the format: 
+```yaml
+TITLE
+- Release note 1
+- Release note 2
+```
+**Note:** For convention, the TITLE should be capitalized.
 
 # Code Reviews
 
