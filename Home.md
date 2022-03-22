@@ -48,12 +48,12 @@ For example:
 
 We follow the following naming convention for our test cases:
 ```
-methodName_conditionUnderTest_expectedBehavior
+<methodName><ConditionUnderTest><ExpectedBehavior>
 ```
 
 Example:
 ```
-isNumberEven_five_shouldReturnFalse
+isNumberEvenFiveShouldReturnFalse
 ```
 
 ## Spotless
@@ -68,6 +68,15 @@ and run the following command to apply fixes to the violations:
 ```
 ./gradlew spotlessApply
 ```
+
+# Code Reviews
+
+PRs can only be merged if all of the following requirements are met:
+* Require approval from at-least one reviewer 
+* Require all checks in the PR templates to be completed
+* Require status checks to pass before merging
+* Require branches to be up to date before merging
+
 # Releases
 
 As part of integrating Continuous Delivery(CD) into the development lifecycle, CI has been set up to trigger release APK generation. The configuration requires the tag to have a prefix in the format `v[0-9]+.[0-9]+.[0-9]+[0-9a-zA-Z.-]+`
@@ -92,10 +101,3 @@ To achieve this in the case of deleting the v1.2.0-quest tag run the command: <b
 
 **NB:** Check out the [README.md](https://github.com/opensrp/fhircore/tree/main/android#keystore-credentials) documentation on _How to set up your Keystore_
 
-# Code Reviews
-
-PRs can only be merged if all of the following requirements are met:
-* Require approval from at-least one reviewer 
-* Require all checks in the PR templates to be completed
-* Require status checks to pass before merging
-* Require branches to be up to date before merging 
