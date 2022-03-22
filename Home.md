@@ -51,9 +51,15 @@ We follow the following naming convention for our test cases:
 <methodName><ConditionUnderTest><ExpectedBehavior>
 ```
 
-Example:
+**Example:** for a sample method: 
+```kotlin
+fun isNumberEven(value:Int):Bool{
 ```
-isNumberEvenFiveShouldReturnFalse
+
+Sample test case:
+
+```
+isNumberEvenWithParameterFiveShouldReturnFalse
 ```
 
 ## Spotless
