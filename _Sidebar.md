@@ -2,7 +2,7 @@ Introduction
 * [Home](https://github.com/OpenSRP/fhircore/wiki)
 
 Development
-* [Code Setup](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Skip-Logic-Relevance---View-visibility-toggle)
+* [Code Setup](https://github.com/opensrp/fhircore/wiki/Code-Setup)
 * [Code Standards](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Calculations)
 * [Code Testing](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Multi-Language-Support)
 * [Code Reviews]()
