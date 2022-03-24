@@ -1,0 +1,1 @@
+Written in love by the [OpenSRP FHIRCore Community](https://github.com/opensrp/fhircore/graphs/contributors). Apache License, Version 2.0
