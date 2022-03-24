@@ -18,7 +18,8 @@ For remote data storage and login, the mobile application requires:
 FHIRcore also interoperates well with:
 - [OpenSRP Web](https://github.com/OpenSRP/web) to access healthcare data from the same HAPI FHIR server.
 
-<img align=center width=400 src="docs/assets/fhircore.png">
+<img width="613" alt="fhircore" src="https://user-images.githubusercontent.com/4817531/159968047-e996f5bc-8295-4648-8866-733fb3dcea62.png">
+
 
 ## Getting Started
 This repository contains the folders
