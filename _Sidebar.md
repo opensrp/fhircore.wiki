@@ -3,7 +3,7 @@ Introduction
 
 Development
 * [Code Setup](https://github.com/opensrp/fhircore/wiki/Code-Setup)
-* [Code Standards](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Calculations)
+* [Code Standards](https://github.com/opensrp/fhircore/wiki/Code-Standards)
 * [Code Testing](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Multi-Language-Support)
 * [Code Reviews]()
 * [Automated Releases]()
