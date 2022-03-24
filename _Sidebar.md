@@ -11,5 +11,5 @@ Development
 Google Summer of Code (GSOC) Project Ideas
 * [FHIRPath & CQL Evaluation enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
 * [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
-* [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
+* Location Mapping Widget Support in SDC](https://github.com/opensrp/fhircore/wiki/Location-Mapping-Widget-Support-in-SDC)
 * [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
