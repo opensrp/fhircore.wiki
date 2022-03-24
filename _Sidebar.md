@@ -12,4 +12,4 @@ Google Summer of Code (GSOC) Project Ideas
 * [FHIRPath & CQL Evaluation enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
 * [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
 * [Location Mapping Widget Support in SDC](https://github.com/opensrp/fhircore/wiki/Location-Mapping-Widget-Support-in-SDC)
-* [Implementation and UI Development of Android FHIR (FHIR Profile  - IPS)](https://github.com/opensrp/fhircore/wiki/Location-Mapping-Widget-Support-in-SDC)
+* [Implementation and UI Development of Android FHIR (FHIR Profile  - IPS)](https://github.com/opensrp/fhircore/wiki/Implementation-and-UI-Development-of-Android-FHIR-(FHIR-Profile----IPS))
