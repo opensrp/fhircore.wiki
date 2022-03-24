@@ -9,10 +9,7 @@ Development
 * [Automated Releases](https://github.com/opensrp/fhircore/wiki/Automated-Releases)
 
 Google Summer of Code (GSOC) Project Ideas
-* [FHIRPath-&-CQL-Evaluation-enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
-* [Project 2](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
-* [Project 3](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
-* [Project 4](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
+* [FHIRPath & CQL Evaluation enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
+* [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
+* [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
+* [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
