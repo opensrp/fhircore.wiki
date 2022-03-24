@@ -6,7 +6,7 @@ Development
 * [Code Standards](https://github.com/opensrp/fhircore/wiki/Code-Standards)
 * [Code Testing](https://github.com/opensrp/fhircore/wiki/Code-Testing)
 * [Code Reviews](https://github.com/opensrp/fhircore/wiki/Code-Reviews)
-* [Automated Releases]()
+* [Automated Releases](https://github.com/opensrp/fhircore/wiki/Automated-Releases)
 
 Google Summer of Code (GSOC)
 * [Project 1](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
