@@ -9,7 +9,7 @@ Development
 * [Automated Releases](https://github.com/opensrp/fhircore/wiki/Automated-Releases)
 
 Quest App Configuration
-* [Overview](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
+* [Overview](https://github.com/opensrp/fhircore/wiki/quest_configuration_overview)
 * [Authoring Questionnaires - Getting Started](https://github.com/opensrp/fhircore/wiki/quest_configuration_authoring_questionnaires)
 * [Posting Questionnaires on the Server](https://github.com/opensrp/fhircore/wiki/Location-Mapping-Widget-Support-in-SDC)
 * [Configure Quest](https://github.com/opensrp/fhircore/wiki/Implementation-and-UI-Development-of-Android-FHIR-(FHIR-Profile----IPS))
