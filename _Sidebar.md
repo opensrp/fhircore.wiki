@@ -8,9 +8,8 @@ Development
 * [Code Reviews](https://github.com/opensrp/fhircore/wiki/Code-Reviews)
 * [Automated Releases](https://github.com/opensrp/fhircore/wiki/Automated-Releases)
 
-Google Summer of Code (GSOC)
-* [Project 1](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
+Google Summer of Code (GSOC) Project Ideas
+* [FHIRPath-&-CQL-Evaluation-enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
 * [Project 2](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
 * [Project 3](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
