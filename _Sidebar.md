@@ -8,6 +8,12 @@ Development
 * [Code Reviews](https://github.com/opensrp/fhircore/wiki/Code-Reviews)
 * [Automated Releases](https://github.com/opensrp/fhircore/wiki/Automated-Releases)
 
+Quest App Configuration
+* [Overview](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
+* [Authoring Questionnaires - Getting Started](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
+* [Posting Questionnaires on the Server](https://github.com/opensrp/fhircore/wiki/Location-Mapping-Widget-Support-in-SDC)
+* [Configure Quest](https://github.com/opensrp/fhircore/wiki/Implementation-and-UI-Development-of-Android-FHIR-(FHIR-Profile----IPS))
+
 Google Summer of Code (GSOC) Project Ideas
 * [FHIRPath & CQL Evaluation enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
 * [Expression based population](https://github.com/opensrp/fhircore/wiki/Expression-based-population)
