@@ -11,15 +11,18 @@ To configure an app in Quest, you’ll need to make some changes to different co
 
 Clone the [FHIR Core repo](https://github.com/opensrp/fhircore). You can get to learn more on FHIR Core architecture [here](https://github.com/opensrp/fhircore/tree/main/android)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8e5ef765-9a9f-4755-bd34-0066b1445b28/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/4817531/160215428-5ad64595-bdf4-46ff-b4d6-f90a33599e43.png)
+
 
 If you would like to log into remote servers and authenticate against remote FHIR APIs, you will need Keycloak credentials. For this, add the following properties to `~/local.properties`
 
-`OAUTH_BASE_URL=https://keycloak-stage.smartregister.org/auth/realms/FHIR_Android/
+```
+OAUTH_BASE_URL=https://keycloak-stage.smartregister.org/auth/realms/FHIR_Android/
 OAUTH_CIENT_ID=fhir-core-client
 OAUTH_CLIENT_SECRET=xxxxxx
 OAUTH_SCOPE=openid
-FHIR_BASE_URL=https://fhir.labs.smartregister.org/fhir/`
+FHIR_BASE_URL=https://fhir.labs.smartregister.org/fhir/
+```
 
 Go to Quest application. Currently running as its own individual application. Under this, we have all the configuration files required to set up a new config.
 
