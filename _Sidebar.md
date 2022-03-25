@@ -12,7 +12,7 @@ Quest App Configuration
 * [Overview](https://github.com/opensrp/fhircore/wiki/Quest-Configuration-Overview)
 * [Authoring Questionnaires - Getting Started](https://github.com/opensrp/fhircore/wiki/Authoring-Questionnaires---Getting-Started)
 * [Posting Questionnaires on the Server](https://github.com/opensrp/fhircore/wiki/Posting-Questionnaires-on-the-Server)
-* [Configure Quest](https://github.com/opensrp/fhircore/wiki/Implementation-and-UI-Development-of-Android-FHIR-(FHIR-Profile----IPS))
+* [Configure Quest](https://github.com/opensrp/fhircore/wiki/Configure-Quest)
 
 Google Summer of Code (GSOC) Project Ideas
 * [FHIRPath & CQL Evaluation enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
