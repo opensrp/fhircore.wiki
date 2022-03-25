@@ -17,3 +17,34 @@ Open the JSON file and validate that the following attributes exist on your ques
 - **UseContext**
     - System
     - Code
+
+```json
+{
+  "resourceType": "Questionnaire",
+  "id": "***",
+  "language": "nb-NO",
+  "name": "***",
+  "title": "***",
+  "subjectType": [
+    "Patient"
+  ],
+  "publisher": "***",
+  "useContext": [
+    {
+      "code": {
+        "system": "http://hl7.org/fhir/codesystem-usage-context-type.html",
+        "code": "focus"
+      },
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "***",
+            "code": "***",
+            "display": "***"
+          }
+        ]
+      }
+    }
+  ]
+}
+```
