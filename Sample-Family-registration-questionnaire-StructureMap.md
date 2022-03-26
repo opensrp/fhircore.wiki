@@ -1,3 +1,4 @@
+```
 map "https://fhir.labs.smartregister.org/fhir/StructureMap/103346" = 'eCBIS Add Family Member Registration'
 
 uses "http://hl7.org/fhir/StructureDefinition/QuestionnaireReponse" as source
@@ -95,3 +96,4 @@ group ExtractFamilyFlag(source src : QuestionnaireResponse, target bundle : Bund
       } "r_flag";
    } "r_family";
 }
+```
