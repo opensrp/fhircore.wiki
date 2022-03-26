@@ -1,7 +1,4 @@
 ```json
-// 20220325235557
-// https://raw.githubusercontent.com/opensrp/fhir-resources/main/ecbis/questionnaire/family_registration_extended.json?token=GHSAT0AAAAAABSZN6Z5QUVQAMFMV7MP7ZAKYR6K3DA
-
 {
   "resourceType": "Questionnaire",
   "meta": {
