@@ -11,6 +11,7 @@ Development
 Quest App Configuration
 * [Overview](https://github.com/opensrp/fhircore/wiki/Quest-Configuration-Overview)
 * [Authoring Questionnaires - Getting Started](https://github.com/opensrp/fhircore/wiki/Authoring-Questionnaires---Getting-Started)
+    * [Authoring Questionnaires - Registration Questionnaires with StructureMaps for extraction](https://github.com/opensrp/fhircore/wiki/Authoring-Questionnaires---Registration-Questionnaires-with-StructureMaps-for-extraction) 
 * [Posting Questionnaires on the Server](https://github.com/opensrp/fhircore/wiki/Posting-Questionnaires-on-the-Server)
 * [Configure Quest](https://github.com/opensrp/fhircore/wiki/Configure-Quest)
 
