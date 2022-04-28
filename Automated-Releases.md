@@ -1,10 +1,15 @@
 # Releases
 
-As part of integrating Continuous Delivery(CD) into the development lifecycle, CI has been set up to trigger release APK generation. The configuration requires the tag to have a prefix in the format `v[0-9]+.[0-9]+.[0-9]+[0-9a-zA-Z.-]+`
+As part of integrating Continuous Delivery(CD) into the development lifecycle, CI has been set up to trigger release APK generation. 
+
+The configuration requires the tag to :
+* Have a _prefix_ in the format `v[0-9]+.[0-9]+.[0-9]+[0-9a-zA-Z.-]+` 
+* Followed by the specific product flavor name _e.g. quest, g6pd, ecbis e.t.c_ 
+* One can then add a suitable _suffix_ depending on the release e.g. `-alpha`, `-rc`, `-beta` e.t.c
 
 Thus the following are all valid tags that will trigger the generation of a release APK 
-> - v1.2.0
-> - v1.2.0-alpha
+> - v1.2.0-quest
+> - v1.2.0-quest-alpha
 > - v1.2.0-g6pd-beta
 > - v1.2.0-quest-rc1
 
