@@ -14,6 +14,7 @@ Quest App Configuration
     * [Authoring Questionnaires - Registration Questionnaires with StructureMaps for extraction](https://github.com/opensrp/fhircore/wiki/Authoring-Questionnaires---Registration-Questionnaires-with-StructureMaps-for-extraction) 
 * [Posting Questionnaires on the Server](https://github.com/opensrp/fhircore/wiki/Posting-Questionnaires-on-the-Server)
 * [Configure Quest](https://github.com/opensrp/fhircore/wiki/Configure-Quest)
+* [Multi-language Support](https://github.com/opensrp/fhircore/wiki/Configure-Quest)
 
 Google Summer of Code (GSOC) Project Ideas
 * [FHIRPath & CQL Evaluation enhancements](https://github.com/opensrp/fhircore/wiki/FHIRPath-&-CQL-Evaluation-enhancements)
