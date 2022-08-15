@@ -1,34 +1,65 @@
 ## FHIR Resources MLS
 This is supported natively as documented in the HL7 FHIR Spec using language extension. See [HL7 FHIR Language Extension](http://www.hl7.org/fhir/languages.html##ext)
 
-Sample usage:
+**Sample usage:**
 
 ```json
 ...
 
-{
-    "linkId": "PR-name-text",
-    "definition": "http://hl7.org/fhir/StructureDefinition/Patient#Patient.name.given",
-    "type": "string", 
-    "text": "First Name",
-    "_text": {
-        "extension": [
-            {
-            "extension": [
-                {
+      "linkId": "PR-gender",
+      "definition": "http://hl7.org/fhir/StructureDefinition/Patient#Patient.gender",
+      "text": "Sex *",
+      "_text": {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+          "extension": [ {
+            "url": "lang",
+            "valueCode": "sw"
+          }, {
+            "url": "content",
+            "valueString": "Jinsia *"
+          } ]
+        } ]
+      },
+      "type": "choice",
+      "required": true,
+      "answerOption": [ {
+        "valueCoding": {
+          "system": "http://hl7.org/fhir/administrative-gender",
+          "code": "female",
+          "display": "Female",
+          "_display": {
+            "extension": [ {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [ {
                 "url": "lang",
                 "valueCode": "sw"
-                },
-                {
+              }, {
                 "url": "content",
-                "valueString": "Jina la kwanza"
-                }
-            ],
-            "url": "http://hl7.org/fhir/StructureDefinition/translation"
-            }
-        ]
-    }             
-}
+                "valueString": "Mwanamke"
+              } ]
+            } ]
+          }
+        }
+      }, {
+        "valueCoding": {
+          "system": "http://hl7.org/fhir/administrative-gender",
+          "code": "male",
+          "display": "Male",
+          "_display": {
+            "extension": [ {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [ {
+                "url": "lang",
+                "valueCode": "sw"
+              }, {
+                "url": "content",
+                "valueString": "Mwanaume"
+              } ]
+            } ]
+          }
+        }
+      } ]
 
 ```
 
