@@ -64,7 +64,9 @@ For more on the .properties file notation, see documentation here
           }
         }
 ```
-Please note, the file identifiers above follow the Android format and can include country and variants as well as part of the qualifier e.g. for a translations specifically for _Kenyan Swahili_ the identifier would read `strings_sw_KE`. For more see documentation on [Android Locales](https://developer.android.com/reference/java/util/Locale)
+Please note, the file identifiers above follow the Android format and can include country and variants as well as part of the qualifier e.g. for a translations specifically for _Kenyan Swahili_ the identifier would read `strings_sw_KE`. For more see documentation on [Android Locales](https://developer.android.com/reference/java/util/Locale). 
+
+Also note, we use the base identifier/prefix `strings` which follows the Android `strings.xml` convention
 
 Content of `strings` file
 ```properties
