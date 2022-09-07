@@ -14,7 +14,7 @@ Quest App Configuration
     * [Authoring Questionnaires - Registration Questionnaires with StructureMaps for extraction](https://github.com/opensrp/fhircore/wiki/Authoring-Questionnaires---Registration-Questionnaires-with-StructureMaps-for-extraction) 
 * [Posting Questionnaires on the Server](https://github.com/opensrp/fhircore/wiki/Posting-Questionnaires-on-the-Server)
 * [Configure Quest](https://github.com/opensrp/fhircore/wiki/Configure-Quest) 
-   * [Supported View Types] (https://github.com/opensrp/fhircore/wiki/Supported-View-Types)
+   * [Supported View Types](https://github.com/opensrp/fhircore/wiki/Supported-View-Types)
       * [Card](https://github.com/opensrp/fhircore/wiki/View-Type-Card)
       * [Column](https://github.com/opensrp/fhircore/wiki/View-Type-Column)
       * [Row](https://github.com/opensrp/fhircore/wiki/View-Type-Row)
