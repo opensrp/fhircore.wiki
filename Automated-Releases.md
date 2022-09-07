@@ -15,8 +15,8 @@ Thus the following are all valid tags that will trigger the generation of a rele
 
 **Note:** e.g. when creating a tag for the _quest version 1.2.0_, use the command:  <br/><br/> `git tag -a v1.2.0-quest -s  && git push origin v1.2.0-quest` <br/><br/> When you run the command, you will be prompted to _add a message_. The message should be of the format: 
 
-|    Template   |   Sample    |
-|------ |------ |
+| Template                                                       | Sample                                                                                                            |
+|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
 | <pre> TITLE <br/> - Release note 1<br/> - Release note 2</pre> | <pre> BETA RELEASE <br/> - Adds Login by PIN functionality <br/> - Fixes sync bug causing crash on install </pre> |
 
 **Note:** For convention, the TITLE should be _Capitalized_.
