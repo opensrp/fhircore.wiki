@@ -2,7 +2,7 @@
 
 ### Local Publishing
 
-At the moment, we have the following FHIR SDK artifacts that need to be released so that they can be included as dependencies on reliant applications e.g. FHIR Core
+At the moment, we have the following FHIR SDK artefacts that need to be released so that they can be included as dependencies on reliant applications e.g. FHIR Core
 
 - Android FHIR Common Library
 - Android FHIR Engine Library
@@ -26,6 +26,6 @@ Once all the above is in place you just need to run the command: <br/>
 
 Your artefact should now be available under your maven local repo. location `~/.m2/repository/com/google/android/fhir/data-capture/0.1.0-beta02-dev/`
 
-Building FHIR Core should now import the new artefact version (_since mavenLocal is already configured as an artefact source_)
+Building FHIR Core should now import the new artefact version. MavenLocal is already configured as an artefact source.
 
 **Note:** This process needs to be repeated for all of the above aforementioned artefacts incase there are changes required there as well for testing. Also note, if you need to test changes present in other un-merged branches, you'd need to build the release artefact from a release branch that has all the other (un-merged) branch changes as well.
