@@ -19,9 +19,11 @@ For instance, if on the master branch under the `object DataCapture : LibraryArt
 
 This approach allows for multiple variations of local artefacts with your development changes and also helps avoid clashes with any remote artifact versions with a similar identifier.
 
-Using the above example you then need to include the new version as a dependency in your `build.gradle` file and reference it like this `api('com.google.android.fhir:data-capture:0.1.0-beta02-dev') {`
+Using the above example you then need to include the new version as a dependency in your `build.gradle` file and reference it like this: <br/> `api('com.google.android.fhir:data-capture:0.1.0-beta02-dev') {`
 
-Once all the above is in place you just need to run the command `./gradlew :datacapture:publishReleasePublicationToMavenLocal`. <br/>
+Once all the above is in place you just need to run the command: <br/>
+`./gradlew :datacapture:publishReleasePublicationToMavenLocal`. <br/>
+
 Your artefact should now be available under your maven local repo. location `~/.m2/repository/com/google/android/fhir/data-capture/0.1.0-beta02-dev/`
 
 Building FHIR Core should now import the new artefact version (_since mavenLocal is already configured as an artefact source_)
