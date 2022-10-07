@@ -7,7 +7,7 @@ Development
 * [Code Testing](https://github.com/opensrp/fhircore/wiki/Code-Testing)
 * [Code Reviews](https://github.com/opensrp/fhircore/wiki/Code-Reviews)
 * [Automated Releases](https://github.com/opensrp/fhircore/wiki/Automated-Releases)
-* [Publishing FHIR SDK Library Artefacts](https://github.com/opensrp/fhircore/wiki/Creating-Android-FHIR-SDK-library-release-artefacts-locally-for-testing)
+* [Publishing FHIR SDK Library Artefacts](https://github.com/opensrp/fhircore/wiki/Creating-Android-FHIR-SDK-library-release-artifacts-locally-for-testing)
 
 Quest App Configuration
 * [Overview](https://github.com/opensrp/fhircore/wiki/Quest-Configuration-Overview)
